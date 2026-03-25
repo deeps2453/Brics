@@ -25,3 +25,7 @@ Type "help", "copyright", "credits" or "license()" for more information.
 ------
 1
 ------
+" This is a PR trail"
+fruits = ["apple", "banana", "cherry"]
+for fruit in fruits:
+    print(f"I love {fruit}!")
